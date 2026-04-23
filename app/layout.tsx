@@ -8,7 +8,7 @@ const inter = Inter({ subsets: ["latin"], variable: "--font-inter" });
 
 export const metadata: Metadata = {
   title: 'TicketFlow - From Slack to Tickets, Automatically',
-  description: 'TicketFlow transforms Slack conversations into actionable tickets in Linear or Jira using AI. No more manual copy-paste. No more lost bugs.',
+  description: 'TicketFlow uses AI to detect bugs, tasks, and decisions in Slack and convert them into structured tickets in Jira or Linear—and even Pull Requests when there\'s enough context.',
   generator: 'v0.app',
   icons: {
     icon: '/logo.png',

@@ -11,7 +11,7 @@ const steps = [
   {
     icon: Sparkles,
     title: "Analyze",
-    description: "AI identifies relevant content like bugs or tasks.",
+    description: "AI detects bugs, tasks, and key decisions from the conversation.",
     color: "text-accent",
     bgColor: "bg-accent/10",
   },

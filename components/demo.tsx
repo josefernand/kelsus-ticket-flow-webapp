@@ -83,7 +83,7 @@ export function Demo() {
               </p>
               <div className="flex items-center gap-2 pt-2">
                 <a href="#" className="inline-flex items-center gap-1 text-sm text-primary hover:underline">
-                  View in Linear <ExternalLink className="w-3 h-3" />
+                  View ticket <ExternalLink className="w-3 h-3" />
                 </a>
               </div>
             </div>
@@ -106,7 +106,7 @@ export function Demo() {
                 <span className="text-xs text-muted-foreground">11:42 AM</span>
               </div>
               <p className="text-sm text-foreground mb-2">
-                I&apos;ve created a ticket in Linear.
+                I&apos;ve created a ticket in your issue tracker.
               </p>
               <div className="flex items-center gap-2">
                 <Bug className="w-4 h-4 text-red-500" />
@@ -115,7 +115,7 @@ export function Demo() {
                 </a>
               </div>
               <button className="mt-3 px-3 py-1.5 text-sm font-medium rounded border border-primary text-primary hover:bg-primary/5 transition-colors">
-                View in Linear
+                View ticket
               </button>
             </div>
           </div>

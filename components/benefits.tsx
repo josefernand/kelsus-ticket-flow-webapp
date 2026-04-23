@@ -4,25 +4,25 @@ const benefits = [
   {
     icon: Shield,
     title: "Never lose important work",
-    description: "Bugs, tasks, and decisions are automatically captured from conversations.",
+    description: "Bugs, tasks, and key decisions are automatically captured before they get lost in chat.",
     gradient: "from-primary to-accent",
   },
   {
     icon: Zap,
     title: "Eliminate manual ticket creation",
-    description: "No more copying messages into Jira or Linear.",
+    description: "No more copying messages into Jira, Linear, or any ticket tool.",
     gradient: "from-accent to-[#10B981]",
   },
   {
     icon: Brain,
     title: "AI-powered understanding",
-    description: "TicketFlow analyzes context, summarizes threads, and generates structured tickets.",
+    description: "Detects bugs, tasks, and decisions—then generates structured tickets or even Pull Requests when there's enough context.",
     gradient: "from-primary to-[#10B981]",
   },
   {
     icon: Rocket,
     title: "Faster execution",
-    description: "Go from conversation to action in seconds.",
+    description: "From conversation to tickets, PRs, and code—in seconds.",
     gradient: "from-[#10B981] to-accent",
   },
 ]

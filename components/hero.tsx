@@ -30,7 +30,7 @@ export function Hero() {
         </h1>
         
         <p className="text-lg sm:text-xl text-muted-foreground mb-8 max-w-2xl mx-auto leading-relaxed text-pretty">
-          Turn Slack messages into Linear or Jira tickets — instantly, with AI.
+          Turn Slack conversations into tickets—and even code.
         </p>
         
         <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
@@ -44,7 +44,7 @@ export function Hero() {
         </div>
         
         <p className="mt-6 text-sm text-muted-foreground">
-          Works with Slack, Linear, and Jira
+          Works with Slack, Jira, Linear, and GitHub
         </p>
       </div>
     </section>

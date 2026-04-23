@@ -14,10 +14,10 @@ export function CTA() {
           
           <div className="relative z-10">
             <h2 className="text-3xl sm:text-4xl font-bold text-white mb-4 text-balance">
-              Stop losing work in Slack
+              No more lost work. Just flow.
             </h2>
             <p className="text-lg text-white/90 mb-8 max-w-xl mx-auto">
-              Start turning conversations into execution—automatically.
+              From chat to execution, automatically.
             </p>
             <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
               <Button size="lg" className="bg-white text-primary hover:bg-white/90 px-8 py-6 text-lg font-semibold">
