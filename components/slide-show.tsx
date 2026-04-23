@@ -5,7 +5,7 @@ import Image from 'next/image'
 import { ChevronUp, ChevronDown } from 'lucide-react'
 import { ThemeToggle } from '@/components/theme-toggle'
 
-const SCROLLABLE_SLIDE = 3 // Demo slide index
+const SCROLLABLE_SLIDE = -1 // no slides need internal scroll
 
 export function SlideShow({ children }: { children: React.ReactNode }) {
   const slides = Children.toArray(children)

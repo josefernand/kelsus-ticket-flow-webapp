@@ -1,7 +1,7 @@
 import Image from "next/image"
-import { Button } from "@/components/ui/button"
-import { ArrowRight, Sparkles } from "lucide-react"
+import { Sparkles } from "lucide-react"
 import { TypewriterWord } from "@/components/typewriter-word"
+import { SeeItInActionButton } from "@/components/see-it-in-action-button"
 
 export function Hero() {
   return (
@@ -33,14 +33,8 @@ export function Hero() {
           Turn Slack conversations into tickets—and even code.
         </p>
         
-        <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-          <Button size="lg" className="bg-primary hover:bg-primary/90 text-primary-foreground px-8 py-6 text-lg">
-            Try TicketFlow
-            <ArrowRight className="ml-2 w-5 h-5" />
-          </Button>
-          <Button size="lg" variant="outline" className="px-8 py-6 text-lg border-border hover:bg-secondary">
-            See it in action
-          </Button>
+        <div className="flex items-center justify-center">
+          <SeeItInActionButton />
         </div>
         
         <p className="mt-6 text-sm text-muted-foreground">
